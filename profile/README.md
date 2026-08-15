@@ -5,8 +5,8 @@
 
 [Galette](https://galette.eu) is an open source web application for membership and contribution management, specially designed for non-profit organizations.
 
-You will find here community driven projects around Galette.
-Sources for Galette itself (core), official plugins, etc. are available on [galette organization](https://github.com/galette).
+You will find here community-driven plugins for Galette.
+Sources for Galette itself (core) are available on [galette organization](https://github.com/galette).
 
 [Keep in touch!](https://galette.eu/site/contact/)
 
@@ -14,8 +14,8 @@ Sources for Galette itself (core), official plugins, etc. are available on [gale
 
 [Galette](https://galette.eu) est une application web open source de gestion des adhérents et des cotisations, spécialement conçue pour les organisations à but non lucratif.
 
-Vous trouverez ici des projets autour de Galette gérés par la communauté.
-Les sources de Galette (le cœur du logiciel), les plugins officiels etc. sont disponibles sur [l'organisation galette](https://github.com/galette).
+Vous trouverez ici des plugins pour Galette gérés par la communauté.
+Les sources de Galette (le cœur du logiciel) sont disponibles sur [l'organisation galette](https://github.com/galette).
 
 [Restons en contact !](https://galette.eu/site/fr/contact/)
 
